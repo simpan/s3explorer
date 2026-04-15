@@ -17,8 +17,9 @@ Supported Providers:
 1. Railway Buckets
 2. AWS S3
 3. Cloudflare R2
-4. MinIO
-5. DigitalOcean Spaces
+4. Google Cloud
+5. MinIO
+6. DigitalOcean Spaces
 
 ### Screenshots
 
